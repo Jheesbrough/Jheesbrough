@@ -17,16 +17,11 @@ jobs:
       - name: Checkout profile repository
         uses: actions/checkout@v4
 
-      # Profile-Widgets is a PRIVATE repo. The default GITHUB_TOKEN is scoped
-      # to this repository only, so a fine-grained PAT with
-      # "Contents: Read-only" on Profile-Widgets is required here.
-      # Store it in this repo under Settings > Secrets > Actions.
       - name: Checkout Profile-Widgets
         uses: actions/checkout@v4
         with:
           repository: Jheesbrough/Profile-Widgets
           path: .profile-widgets
-          token: ${{ secrets.WIDGETS_REPO_TOKEN }}
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
