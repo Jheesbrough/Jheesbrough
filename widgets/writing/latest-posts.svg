@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="130" viewBox="0 0 450 130" role="img" aria-labelledby="title">
+  <title id="title">Latest Writing</title>
+  <style>
+    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #ffffff; }
+    .post { font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #e6e6e6; }
+    .meta { font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #9f9f9f; opacity: 0.8; }
+    .desc { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #9f9f9f; }
+    .rule { stroke: #2a2a2a; stroke-width: 1; }
+  </style>
+  <rect x="0.5" y="0.5" rx="4.5" width="449" height="129" fill="#151515"/>
+  <text x="25" y="35" class="title">Latest Writing</text>
+  <text x="25" y="69" class="post">The death of the public codebase</text>
+  <text x="25" y="86" class="meta">5 Dec 2026 · Architecture, Agents, Open source</text>
+  <text x="25" y="105" class="desc">I don't want to see your code. Why do you want to see mine?</text>
+</svg>
