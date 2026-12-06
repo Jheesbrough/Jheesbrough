@@ -15,18 +15,18 @@ jobs:
 
     steps:
       - name: Checkout profile repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Checkout Profile-Widgets
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: Jheesbrough/Profile-Widgets
           path: .profile-widgets
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: '22'
+          node-version: '24'
 
       - name: Install dependencies
         working-directory: .profile-widgets
@@ -36,8 +36,12 @@ jobs:
         working-directory: .profile-widgets
         run: npx puppeteer browsers install chrome
 
+      # Fine-grained PAT owned by Jheesbrough: all repositories, Metadata read-only.
+      # The languages widget counts private repos, which GITHUB_TOKEN can't see.
       - name: Generate widgets
         working-directory: .profile-widgets
+        env:
+          WIDGETS_GITHUB_TOKEN: ${{ secrets.WIDGETS_GITHUB_TOKEN }}
         run: npm start
 
       - name: Copy widgets into the profile repo
