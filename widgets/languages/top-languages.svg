@@ -8,34 +8,34 @@
   </clipPath>
   <g clip-path="url(#bar)">
     <rect x="20" y="50" width="400" height="8" fill="#262c36"/>
-    <rect x="20.00" y="50" width="161.67" height="8" fill="#3178c6"/>
-    <rect x="181.67" y="50" width="57.24" height="8" fill="#00ADD8"/>
-    <rect x="238.91" y="50" width="43.84" height="8" fill="#f1e05a"/>
-    <rect x="282.75" y="50" width="33.14" height="8" fill="#3572A5"/>
-    <rect x="315.89" y="50" width="17.16" height="8" fill="#7355dd"/>
-    <rect x="333.05" y="50" width="14.00" height="8" fill="#dea584"/>
-    <rect x="347.05" y="50" width="12.27" height="8" fill="#F05138"/>
-    <rect x="359.32" y="50" width="11.81" height="8" fill="#012456"/>
-    <rect x="371.13" y="50" width="48.87" height="8" fill="#6e7681"/>
+    <rect x="20.00" y="50" width="166.16" height="8" fill="#3178c6"/>
+    <rect x="186.16" y="50" width="54.78" height="8" fill="#00ADD8"/>
+    <rect x="240.95" y="50" width="47.39" height="8" fill="#f1e05a"/>
+    <rect x="288.33" y="50" width="31.72" height="8" fill="#3572A5"/>
+    <rect x="320.05" y="50" width="16.42" height="8" fill="#7355dd"/>
+    <rect x="336.47" y="50" width="13.40" height="8" fill="#dea584"/>
+    <rect x="349.87" y="50" width="11.74" height="8" fill="#F05138"/>
+    <rect x="361.61" y="50" width="11.31" height="8" fill="#012456"/>
+    <rect x="372.92" y="50" width="47.08" height="8" fill="#6e7681"/>
   </g>
   <g>
     <circle cx="24.00" cy="86" r="4" fill="#3178c6"/>
-    <text x="34.00" y="90" font-size="12"><tspan font-weight="600" fill="#e6edf3">TypeScript</tspan><tspan dx="6" fill="#9198a1">40.4%</tspan></text>
+    <text x="34.00" y="90" font-size="12"><tspan font-weight="600" fill="#e6edf3">TypeScript</tspan><tspan dx="6" fill="#9198a1">41.5%</tspan></text>
     <circle cx="157.33" cy="86" r="4" fill="#00ADD8"/>
-    <text x="167.33" y="90" font-size="12"><tspan font-weight="600" fill="#e6edf3">Go</tspan><tspan dx="6" fill="#9198a1">14.3%</tspan></text>
+    <text x="167.33" y="90" font-size="12"><tspan font-weight="600" fill="#e6edf3">Go</tspan><tspan dx="6" fill="#9198a1">13.7%</tspan></text>
     <circle cx="290.67" cy="86" r="4" fill="#f1e05a"/>
-    <text x="300.67" y="90" font-size="12"><tspan font-weight="600" fill="#e6edf3">JavaScript</tspan><tspan dx="6" fill="#9198a1">11.0%</tspan></text>
+    <text x="300.67" y="90" font-size="12"><tspan font-weight="600" fill="#e6edf3">JavaScript</tspan><tspan dx="6" fill="#9198a1">11.8%</tspan></text>
     <circle cx="24.00" cy="110" r="4" fill="#3572A5"/>
-    <text x="34.00" y="114" font-size="12"><tspan font-weight="600" fill="#e6edf3">Python</tspan><tspan dx="6" fill="#9198a1">8.3%</tspan></text>
+    <text x="34.00" y="114" font-size="12"><tspan font-weight="600" fill="#e6edf3">Python</tspan><tspan dx="6" fill="#9198a1">7.9%</tspan></text>
     <circle cx="157.33" cy="110" r="4" fill="#7355dd"/>
-    <text x="167.33" y="114" font-size="12"><tspan font-weight="600" fill="#e6edf3">C#</tspan><tspan dx="6" fill="#9198a1">4.3%</tspan></text>
+    <text x="167.33" y="114" font-size="12"><tspan font-weight="600" fill="#e6edf3">C#</tspan><tspan dx="6" fill="#9198a1">4.1%</tspan></text>
     <circle cx="290.67" cy="110" r="4" fill="#dea584"/>
-    <text x="300.67" y="114" font-size="12"><tspan font-weight="600" fill="#e6edf3">Rust</tspan><tspan dx="6" fill="#9198a1">3.5%</tspan></text>
+    <text x="300.67" y="114" font-size="12"><tspan font-weight="600" fill="#e6edf3">Rust</tspan><tspan dx="6" fill="#9198a1">3.4%</tspan></text>
     <circle cx="24.00" cy="134" r="4" fill="#F05138"/>
-    <text x="34.00" y="138" font-size="12"><tspan font-weight="600" fill="#e6edf3">Swift</tspan><tspan dx="6" fill="#9198a1">3.1%</tspan></text>
+    <text x="34.00" y="138" font-size="12"><tspan font-weight="600" fill="#e6edf3">Swift</tspan><tspan dx="6" fill="#9198a1">2.9%</tspan></text>
     <circle cx="157.33" cy="134" r="4" fill="#012456"/>
-    <text x="167.33" y="138" font-size="12"><tspan font-weight="600" fill="#e6edf3">PowerShell</tspan><tspan dx="6" fill="#9198a1">3.0%</tspan></text>
+    <text x="167.33" y="138" font-size="12"><tspan font-weight="600" fill="#e6edf3">PowerShell</tspan><tspan dx="6" fill="#9198a1">2.8%</tspan></text>
     <circle cx="290.67" cy="134" r="4" fill="#6e7681"/>
-    <text x="300.67" y="138" font-size="12"><tspan font-weight="600" fill="#e6edf3">Other</tspan><tspan dx="6" fill="#9198a1">12.2%</tspan></text>
+    <text x="300.67" y="138" font-size="12"><tspan font-weight="600" fill="#e6edf3">Other</tspan><tspan dx="6" fill="#9198a1">11.8%</tspan></text>
   </g>
 </svg>
