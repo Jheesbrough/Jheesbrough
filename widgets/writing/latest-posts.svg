@@ -1,15 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="450" height="210" viewBox="0 0 450 210" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="160" viewBox="0 0 440 160" role="img" aria-labelledby="title" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
   <title id="title">Latest Writing</title>
-  <style>
-    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #ffffff; }
-    .post { font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #e6e6e6; }
-    .meta { font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #9f9f9f; opacity: 0.8; }
-    .desc { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #9f9f9f; }
-    .rule { stroke: #2a2a2a; stroke-width: 1; }
-  </style>
-  <rect x="0.5" y="0.5" rx="4.5" width="449" height="209" fill="#151515"/>
-  <text x="25" y="35" class="title">Latest Writing</text>
-  <text x="25" y="69" class="post">The death of the public codebase</text>
-  <text x="25" y="86" class="meta">5 Dec 2026 · Architecture, Agents, Open source</text>
-  <text x="25" y="105" class="desc">I don't want to see your code. Why do you want to see mine?</text>
+  <rect x="0.5" y="0.5" width="439" height="159" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <text x="20" y="32" font-size="18" font-weight="700" fill="#e6edf3">Latest Writing</text>
+  <text x="420" y="31" font-size="12" fill="#9198a1" text-anchor="end">jae.sh</text>
+  <text x="20" y="66" font-size="14" font-weight="600" fill="#e6edf3">The death of the public codebase</text>
+  <text x="20" y="83" font-size="11" fill="#9198a1">5 Dec 2026 · Writing, Architecture, Agents, Open source</text>
+  <text x="20" y="102" font-size="12" fill="#9198a1">I don't want to see your code. Why do you want to see mine?</text>
 </svg>
